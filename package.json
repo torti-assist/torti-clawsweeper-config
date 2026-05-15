@@ -1,0 +1,15 @@
+{
+  "name": "@torti/clawsweeper-config",
+  "version": "1.0.0",
+  "description": "ClawSweeper configuration for Torti AI assistant",
+  "type": "module",
+  "scripts": {
+    "validate": "clawsweeper validate-config"
+  },
+  "keywords": ["openclaw", "clawsweeper", "issue-triage", "automation"],
+  "author": "Torti",
+  "license": "MIT",
+  "devDependencies": {
+    "@openclaw/clawsweeper": "github:openclaw/clawsweeper"
+  }
+}
